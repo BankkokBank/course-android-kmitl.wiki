@@ -8,7 +8,7 @@ controller >>> ดักจับ action ที่เข้ามา เปน e
 
 android จะ extend จาก view class เป็นเขียนแบบ tree ยิ่ง แตกกิ่งเยอะชั้นเยอะ แอพยิ่งช้า
 
-## view
+view
 
 มี 2 กลุ่ม
 
