@@ -24,6 +24,8 @@ home work
 
 3.ลบ dot ได้ทั้งหมด ปุ่ม clear all
 
+4.เพิ่ม dot ด้วยการ touch/press ที่ dotView
+
 
 
 
